@@ -1,5 +1,7 @@
 # Provider mock E2E
 
+Documentation: [Quick reference](https://www.lmctl.com/tools/provider-mock-e2e/) · [LLM skill](https://www.lmctl.com/tools/provider-mock-e2e/skill.html) · [Guide](https://www.lmctl.com/tools/provider-mock-e2e/guide.html) · [Reference](https://www.lmctl.com/tools/provider-mock-e2e/reference.html)
+
 Real coding tools installed by lminstall, pointed at a checksum-verified lmmock release. The gate needs no provider credentials and makes no model request to a vendor. Every prompt runs in an empty working directory and temporary HOME. Tools themselves are unmodified.
 
 The matrix starts with locally qualified Claude Code, Codex, Gemini, Copilot, OpenCode, Qwen, Pi, Kimi, Miniplayer, lmplayer, DSH, Agy and Hermes on Linux, macOS and Windows. Further providers are admitted after a real local prompt, request audit and semantic negative control pass. CI records the installed versions; upstream latest packages can change.
