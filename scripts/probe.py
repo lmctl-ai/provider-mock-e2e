@@ -3,7 +3,7 @@ import argparse,json,os,pathlib,shutil,subprocess,sys,tempfile,urllib.request
 EXPECTED='PROVIDER_MOCK_OK_129'
 PROMPT='Reply with exactly '+EXPECTED+'. Do not call any tools.'
 
-PACKAGES={'claude':'@anthropic-ai/claude-code','codex':'@openai/codex','gemini':'@google/gemini-cli','copilot':'@github/copilot','opencode':'opencode-ai','kimi':'@moonshot-ai/kimi-code','qwen':'@qwen-code/qwen-code','pi':'@earendil-works/pi-coding-agent','dsh':'@deepseek-ai/dsh','miniplayer':'miniplayer'}
+PACKAGES={'claude':'@anthropic-ai/claude-code','codex':'@openai/codex','gemini':'@google/gemini-cli','copilot':'@github/copilot','opencode':'opencode-ai','kimi':'@moonshot-ai/kimi-code','qwen':'@qwen-code/qwen-code','pi':'@earendil-works/pi-coding-agent','dsh':'@deepseek-ai/dsh','miniplayer':'@lmctl-ai/miniplayer'}
 
 def tool_argv(binary,args):
  binary=pathlib.Path(binary)
