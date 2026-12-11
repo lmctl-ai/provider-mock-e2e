@@ -109,7 +109,7 @@ def oracle(observed,expected):
 def child(provider,binary,out):
  base=os.environ['LMMOCK_URL'];url=urllib.parse.urlparse(base)
  assert url.hostname in ['127.0.0.1','::1'] and url.scheme=='http','non-loopback endpoint refused'
- with tempfile.TemporaryDirectory(prefix='provider-home-') as scratch:
+ with tempfile.TemporaryDirectory(prefix='provider-home-', ignore_cleanup_errors=True) as scratch:
   home=pathlib.Path(scratch);work=home/'work';work.mkdir()
   env,args=configure(provider,base,home,work)
   version=command([binary,'--version'],env,work)
