@@ -4,6 +4,14 @@ Provider mock E2E runs real coding tools (installed by lminstall) against a chec
 
 Durable project knowledge lives in [durable-memory/](durable-memory/index.md). Start at `durable-memory/index.md`, then open only the chapters you need. Update the chapters and the index in the same commit as a change that affects them.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/provider-mock-e2e
+depends_on: lmctl-ai/lmctl, lmctl-ai/lminstall
+tests: lmctl-ai/lmmock, lmctl-ai/miniplayer, lmctl-ai/kimi-code, lmctl-ai/deepseek-harness
+```
+
 ## Rules
 
 - Never commit or print secrets; the gate accepts no provider key.
